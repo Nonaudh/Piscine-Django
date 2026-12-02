@@ -1,0 +1,43 @@
+<!doctype html>
+
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>popup</title>
+</head>
+
+<body>
+    <form>
+        <label for="firstname">firstname : </label>
+        <input type="text" id="firstname" name="firstname"><br>
+
+        <label for="name">name : </label>
+        <input type="text" id="name" name="name"><br>
+
+        <label for="age">age : </label>
+        <input type="number" id="age" name="age"><br>
+
+        <label for="phone">phone : </label>
+        <input type="tel" id="phone" name="phone"><br>
+
+        <label for="email">email : </label>
+        <input type="email" id="email" name="email"><br>
+
+        <label for="student">student at 42 ? </label>
+        <input type="checkbox" id="student" name="student"><br>
+
+        <label for="male">male</label>
+        <input type="radio" id="gender_male" name="gender" value="male">
+        <label for="female">female</label>
+        <input type="radio" id="gender_female" name="gender" value="female">
+        <label for="other">other</label>
+        <input type="radio" id="gender_other" name="gender" value="other"><br>
+
+        <button type="submit" onclick="displayFormContents()">Click here my dude</button>
+    </form>
+</body>
+
+<script src="popup.js"></script>
+</html>
