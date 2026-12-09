@@ -1,9 +1,10 @@
-def my_sort(d):
-	if (len(d) == 0):
-		return
-	min_value = min(d.values(), key=int)
-	print(min_value)
+def my_print(d):
+	for x in d.keys():
+		print(x)
 
+def my_sort(d):
+	sorted_dict = dict(sorted(d.items(), key=lambda item: (int(item[1]), str(item[0].lower()))))
+	my_print(sorted_dict)
 
 if __name__ == '__main__':
 	d = {
